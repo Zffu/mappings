@@ -1,0 +1,6 @@
+{
+    "type": "mcp-tsrg",
+    "files": {
+        "tsrg": "joined.tsrg"
+    }
+}

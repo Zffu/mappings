@@ -1,0 +1,7 @@
+{
+    "type": "mcp",
+    "files": {
+        "srg": "joined.srg",
+        "csv": ["fields.csv", "methods.csv", "params.csv"]
+    }
+}
